@@ -1,0 +1,13 @@
+"use strict";
+let myString = "Hello, TypeScript!";
+let myNumber = 42;
+let myBoolean = true;
+let myAny = { data: "can be anything" };
+let myArray = [1, 2, 3, 4, 5];
+let myStringArray = ["apple", "banana", "cherry"];
+console.log(myString);
+console.log(myNumber);
+console.log(myBoolean);
+console.log(myAny);
+console.log(myArray);
+console.log(myStringArray);
